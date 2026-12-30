@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://sitemap-a.dcq1o27iftb6idcd71j0pturoj567bqhk.oast.site/sitemap.xml
